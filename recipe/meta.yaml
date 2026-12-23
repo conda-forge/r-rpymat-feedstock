@@ -3,7 +3,7 @@
 
 package:
   name: r-rpymat
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 39587f0a27bd4b772bf39bd5c8f670c8eb6e71f5e9d917da27864166600aa220
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
